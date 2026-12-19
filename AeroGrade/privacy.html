@@ -53,8 +53,9 @@
 </ul>
 
 <h2>Network connections</h2>
-<p>AeroGrade contacts the grade portal of the district you chose: its Home Access Center address, or, for Austin ISD, Frontline's Self-Serve address for the district (<code>austin.erp.frontlineeducation.com</code>).</p>
-<p>If you have added an Austin ISD student, AeroGrade also reads one small status file, at most once a day, from AeroGrade's own web page (<code>cowfollowdog.github.io/AeroGrade/portal-status.json</code>), the same site as this policy. It lets AeroGrade pause or hold an Austin ISD connection quickly if the district's portal changes, without waiting for an app update. The request is a plain download of one fixed file: it carries no name, username, password, grade, identifier or cookie, and nothing about you is sent or kept. Like any website, GitHub, which hosts that page, can see the internet address a request comes from; AeroGrade receives nothing. A phone with only Home Access Center students never makes it. AeroGrade makes no other network requests.</p>
+<p>AeroGrade contacts the grade portal of the district you chose: its Home Access Center address, or, for Austin ISD, Frontline's Self-Serve address for the district (<code>austin.erp.frontlineeducation.com</code>), and any address that portal itself forwards to, as a browser would.</p>
+<p><strong>Checks in the background.</strong> When iOS allows it, AeroGrade checks for new grades while you are not using it, as often as you choose in Settings › Check for grades (every three hours to start), or never. A background check is the same sign-in and page read as opening the app: it goes from your device to your district's portal and nowhere else, and what it finds is saved on your device and, if you have notifications on, shown in a notification there.</p>
+<p>If you have added an Austin ISD student, AeroGrade also reads one small status file, at most once a day, from AeroGrade's own web page (<code>cowfollowdog.github.io/AeroGrade/portal-status.json</code>), the same site as this policy. It lets AeroGrade pause or hold an Austin ISD connection quickly if the district's portal changes, without waiting for an app update. The request is a plain download of one fixed file: it carries no name, username, password, grade, identifier or cookie, and nothing about you is sent or kept. Like any website, GitHub, which hosts that page, can see the internet address a request comes from; AeroGrade receives nothing. A phone with only Home Access Center students never makes it. Like any App Store app, AeroGrade may ask Apple to confirm its own App Store install, which carries nothing about you. AeroGrade makes no other network requests.</p>
 
 <h2>Your age range, where the law requires it</h2>
 <p>Some places, Texas among them, require apps to check a user's age category through the App Store. On iOS 26.2 and later, where Apple says this applies to your account, AeroGrade asks Apple for your age range (for example, "under 18"). AeroGrade never sees your birthday. It uses the answer only to meet that law: nothing in the app changes, and the answer is not stored and is never sent anywhere.</p>
@@ -77,7 +78,7 @@
 <h2>Contact</h2>
 <p>Questions about privacy in AeroGrade can be raised as an issue at <a href="https://github.com/cowfollowdog/cowfollowdog.github.io/issues">github.com/cowfollowdog/cowfollowdog.github.io/issues</a>.</p>
 
-<p class="updated">Last updated: 22 October 2026.</p>
+<p class="updated">Last updated: 15 December 2026.</p>
 
 </body>
 </html>
