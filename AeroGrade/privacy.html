@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AeroGrade — Privacy Policy</title>
+<title>AeroGrade privacy policy</title>
 <style>
   :root { color-scheme: light dark; }
   body {
@@ -29,33 +29,36 @@
 <body>
 
 <h1>AeroGrade Privacy Policy</h1>
-<p class="sub">The short version: AeroGrade collects nothing, because there is nowhere for it to send anything.</p>
+<p class="sub">AeroGrade reads your school portal directly. We don’t collect your grades, password or Ask chats.</p>
 
 <h2>There is no AeroGrade server</h2>
-<p>AeroGrade has no backend. It signs in to your school district's grade portal (Home Access Center, or Frontline Student and Parent Self-Serve for Austin ISD) directly from your device and reads the same pages you would in a browser. There is no AeroGrade account, no sign-up, and no service of ours that your data passes through — because no such service exists.</p>
+<p>AeroGrade has no backend. It signs in to your school district's grade portal (Home Access Center, or Frontline Student and Parent Self-Serve for Austin ISD) directly from your device and reads the same pages you would in a browser. There is no AeroGrade account, no sign-up, and no service of ours that your data passes through, because no such service exists.</p>
 
 <h2>What is stored, and where</h2>
 <ul>
   <li><strong>Your district password</strong> lives in the iOS Keychain on your device. It is sent to your district's grade portal over HTTPS to sign in, and nowhere else.</li>
-  <li><strong>Your grades, transcript, attendance, schedule and report cards</strong> are stored on your device, where only AeroGrade and its own widgets can read them, so the app works offline and can show you what changed.</li>
+  <li><strong>Your grades, transcript, attendance, schedule and report cards</strong> are saved locally for offline use. Widgets, Siri, Shortcuts and local notifications can show school information, including on the Lock Screen, depending on your settings.</li>
   <li><strong>Your planner, goals, settings and appearance choices</strong> are stored on your device.</li>
-  <li><strong>Your Ask chats</strong>, the questions you ask about your grades and their answers, are stored on your device. They are answered on the device: where your iPhone has Apple's on-device model, it reads the question there, and AeroGrade works out every figure from your saved grades. Nothing you ask is sent anywhere. Settings › Ask › Delete all chats removes them.</li>
+  <li><strong>Your Ask chats</strong> are saved alongside grades. Questions are answered on your device: Apple’s on-device model may help read your question, and AeroGrade calculates figures from your saved grades. AeroGrade doesn’t upload questions for processing. Settings › Ask › Delete all chats removes the selected student’s chats from the app.</li>
 </ul>
-<p>Signing out removes that student's password, grades, planner, goals and chats from the device. Deleting the app removes everything.</p>
-<p><strong>Backups.</strong> Like other app data, your saved grades, planner and settings are included in your own iCloud or computer backup of the device, which is encrypted and which only you can restore. Your district password is not: it is kept "this device only", so it never leaves the phone in a backup. After restoring to a new phone, AeroGrade shows your saved grades and asks you to sign in again before it can check for new ones.</p>
+<p>Signing out removes that student’s saved grades, planner, goals and chats from the app and asks Keychain to delete that profile’s password entry. Other profiles keep their own entries, even for the same login. Device-wide settings remain. Sign out before deleting the app: deleting an app alone may leave Keychain items on the device.</p>
+<p><strong>Backups.</strong> Your iCloud or computer backups may include saved school data, Ask chats (questions and answers), planner and settings. Computer backups are not encrypted by default; choose encryption when backing up. Deleting data in the app does not erase earlier backups. The saved password is a device-only Keychain item: it does not sync through iCloud Keychain and cannot be transferred to another device by restoring a backup. Sign in again on a new phone.</p>
 
 <h2>What is not collected</h2>
 <ul>
-  <li>No analytics, telemetry, crash reporting or usage statistics.</li>
+  <li>No analytics, telemetry or crash reports sent to us by AeroGrade.</li>
   <li>No advertising, advertising identifiers, or ad networks.</li>
   <li>No tracking of any kind, across apps or otherwise.</li>
   <li>No third-party SDKs that collect data. AeroGrade's only third-party dependency is an open-source HTML parser that runs entirely on your device.</li>
 </ul>
 
+<p><strong>Local diagnostics.</strong> To troubleshoot, AeroGrade keeps a device-wide log of check times, sign-in outcomes, counts, performance and Ask activity (not chat text or passwords). The log retains the latest 200 events plus recent background activity for eight days, up to 1,500 events total. It can include activity from removed profiles. The app can also save structural descriptions of unreadable portal pages. These diagnostics are not automatically sent to us.</p>
+
 <h2>Network connections</h2>
 <p>AeroGrade contacts the grade portal of the district you chose: its Home Access Center address, or, for Austin ISD, Frontline's Self-Serve address for the district (<code>austin.erp.frontlineeducation.com</code>), and any address that portal itself forwards to, as a browser would.</p>
-<p><strong>Checks in the background.</strong> When iOS allows it, AeroGrade checks for new grades while you are not using it, as often as you choose in Settings › Check for grades (every three hours to start), or never. A background check is the same sign-in and page read as opening the app: it goes from your device to your district's portal and nowhere else, and what it finds is saved on your device and, if you have notifications on, shown in a notification there.</p>
-<p>If you have added an Austin ISD student, AeroGrade also reads one small status file, at most once a day, from AeroGrade's own web page (<code>cowfollowdog.github.io/AeroGrade/portal-status.json</code>), the same site as this policy. It lets AeroGrade pause or hold an Austin ISD connection quickly if the district's portal changes, without waiting for an app update. The request is a plain download of one fixed file: it carries no name, username, password, grade, identifier or cookie, and nothing about you is sent or kept. Like any website, GitHub, which hosts that page, can see the internet address a request comes from; AeroGrade receives nothing. A phone with only Home Access Center students never makes it. Like any App Store app, AeroGrade may ask Apple to confirm its own App Store install, which carries nothing about you. AeroGrade makes no other network requests.</p>
+<p><strong>Checks in the background.</strong> Settings › Check for grades controls automatic checks (every three hours by default, when iOS allows). These can read several portal pages for multiple students. Checks may try again later after a refusal or browser challenge. Results are saved on your device and can trigger local alerts. Off stops automatic checks, not checks you request. A Check for new grades automation can still check and send enabled alerts, even on low battery or in Low Power Mode. Disable that automation in Shortcuts to stop it.</p>
+<p><strong>Portal status.</strong> With a real student (not just demos), AeroGrade checks a fixed file on GitHub Pages (<code>cowfollowdog.github.io/AeroGrade/portal-status.json</code>) on activation or during eligible background and Shortcuts checks. It attempts this at most once per 24 hours. Removing the last real student clears the file and resets that timer, so adding another student may lead to another check sooner. The request contains no student, district, grade, account or device identifier and no cookie. GitHub can see your internet address, as on any website.</p>
+<p>The file can pause portal reads or direct the app to use published averages. It does not block a sign-in you start yourself. Changes apply once read, not instantly. A failed download can leave the last copy in use for up to seven days from retrieval. Without a usable copy, the app checks normally. AeroGrade may also ask Apple to verify its installation.</p>
 
 <h2>Your age range, where the law requires it</h2>
 <p>Some places, Texas among them, require apps to check a user's age category through the App Store. On iOS 26.2 and later, where Apple says this applies to your account, AeroGrade asks Apple for your age range (for example, "under 18"). AeroGrade never sees your birthday. It uses the answer only to meet that law: nothing in the app changes, and the answer is not stored and is never sent anywhere.</p>
@@ -64,7 +67,12 @@
 <p>If you install a beta through Apple's TestFlight app, Apple may share crash reports, and any feedback or screenshots you choose to send, with the developer. That happens in TestFlight, not in AeroGrade, and is covered by Apple's privacy policy. The App Store version has no beta feedback.</p>
 
 <h2>Children</h2>
-<p>AeroGrade is used by students, including students under 13. It is designed for that: it collects no personal information, shows no advertising, and has no social features, no accounts and no way to share anything with anyone.</p>
+<p>AeroGrade is used by students, including students under 13. It collects no personal information, shows no advertising and has no social features or AeroGrade accounts.</p>
+
+<h2>Sharing you choose</h2>
+<p>You can copy or share a mismatch report. It includes grades, category labels, the portal host and grading details, but omits passwords and the student, teacher, class and assignment name fields. Category labels may themselves contain names. Check the preview and remove private details before sending anything.</p>
+<p>You can review and copy diagnostics for all students on this phone in Settings. AeroGrade’s Copy buttons for diagnostics, Ask messages, reports and teacher addresses put text on this device’s clipboard only. Text you select and copy using system controls may be available on nearby Apple devices through Universal Clipboard.</p>
+<p>Opening a teacher email draft gives the mail app the teacher’s address and school course title, not your nickname for the class. You decide whether to send it. AeroGrade does not automatically send reports or email.</p>
 
 <h2>Your district's data is your district's</h2>
 <p>The grades AeroGrade displays belong to you and your school district. AeroGrade only reads them; it never modifies anything in your district's portal and cannot submit, change or delete a grade.</p>
@@ -78,7 +86,7 @@
 <h2>Contact</h2>
 <p>Questions about privacy in AeroGrade can be raised as an issue at <a href="https://github.com/cowfollowdog/cowfollowdog.github.io/issues">github.com/cowfollowdog/cowfollowdog.github.io/issues</a>.</p>
 
-<p class="updated">Last updated: 15 December 2026.</p>
+<p class="updated">Last updated: 20 December 2026.</p>
 
 </body>
 </html>
